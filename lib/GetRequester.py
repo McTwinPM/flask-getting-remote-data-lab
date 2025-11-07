@@ -21,7 +21,7 @@ class GetRequester:
             data = json.loads(response_body)
             with open("data.json", "w") as json_file:
                 json.dump(data, json_file)
-            return response_body
+            return data
         except json.JSONDecodeError:
             return {"error": "Failed to load data"}
 
